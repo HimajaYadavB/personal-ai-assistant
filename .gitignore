@@ -1,0 +1,6 @@
+.env
+node-modules/
+.mcp.json
+credentials/
+.last-check-time.json
+.vscode/

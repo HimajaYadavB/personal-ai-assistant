@@ -1,0 +1,16 @@
+{
+  "name": "dev-assistant",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "sync": "node scripts/sync-mcp-config.js",
+    "check": "node scripts/check-updates.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "node-notifier": "^10.0.1"
+  }
+}

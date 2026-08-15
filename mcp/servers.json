@@ -1,0 +1,48 @@
+{
+  "gitlab": {
+    "command": "npx",
+    "args": ["-y", "@zereight/mcp-gitlab"],
+    "env": {
+      "GITLAB_PERSONAL_ACCESS_TOKEN": "$GITLAB_TOKEN",
+      "GITLAB_API_URL": "$GITLAB_API_URL"
+    }
+  },
+  "github": {
+    "command": "npx",
+    "args": ["-y", "@github/mcp-server"],
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "$GITHUB_TOKEN"
+    }
+  },
+  "jira": {
+    "command": "npx",
+    "args": ["-y", "mcp-atlassian"],
+    "env": {
+      "JIRA_URL": "$JIRA_URL",
+      "JIRA_USERNAME": "$JIRA_USERNAME",
+      "JIRA_API_TOKEN": "$JIRA_TOKEN"
+    }
+  },
+  "gmail": {
+    "command": "npx",
+    "args": ["-y", "gmail-mcp-server"],
+    "env": {
+      "GMAIL_CLIENT_ID": "$GMAIL_CLIENT_ID",
+    "GMAIL_CLIENT_SECRET": "$GMAIL_CLIENT_SECRET"
+    }
+  },
+  "postman": {
+    "command": "npx",
+    "args": ["-y", "@postman/postman-mcp-server"],
+    "env": {
+      "POSTMAN_API_KEY": "$POSTMAN_API_KEY"
+    }
+  },
+  "excel": {
+    "command": "npx",
+    "args": ["-y", "@negokaz/excel-mcp-server"],
+    "env": {
+      "EXCEL_MCP_PAGING_CELLS_LIMIT": "4000"
+    }
+  }
+}

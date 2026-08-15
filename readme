@@ -1,0 +1,18 @@
+dev-assistant/
+├── mcp/
+│   └── servers.json
+├── scripts/
+│   ├── sync-mcp-config.js
+│   └── check-updates.js
+├── credentials/
+│   └── gcp-oauth.keys.json      (you add this)
+├── .github/
+│   └── agents/
+│       └── dev-assistant.agent.md
+├── .env.example
+├── .env                          (you create, never committed)
+├── .gitignore
+├── AGENTS.md
+├── CLAUDE.md
+├── .mcp.json                     (generated, never committed)
+└── package.json
